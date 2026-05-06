@@ -1,0 +1,187 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #eff4f3;
+  color: #000000;;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+main {
+    max-width: 1600px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+p {
+    color: #444;
+}
+
+section {
+    padding: 60px 80px;
+}
+
+#navigation {
+  background-color: #e9ebeb;
+  color: #fff;
+  padding: 20px 60px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#navigation ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  flex-flow: wrap;
+}
+
+#navigation a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  transition: 0.3s;
+ }
+
+#navigation a:hover {
+  color: #51cc86;
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  color: #51cc86;
+  text-align: center;
+  padding: 20px;
+}
+
+.btn {
+  display: inline-block;
+   padding: 10px 20px;
+  background-color: #51cc86;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease; 
+}
+
+.stats{
+  display:flex;
+  gap: 20px;
+  list-style: none;
+  padding:10px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.form-btn {
+  padding: 10px 20px;
+  background-color: #51cc86;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; 
+}
+
+  input,
+ textarea {
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  background-color: #e9ebeb;
+ }
+
+textarea {
+  height: 150px;
+  resize: none;
+}
+
+#contact{
+  padding: 20px;
+  text-align: center;
+  background-color: #51cc86;
+}
+
+footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  list-style: none;
+  margin-top: 10px;
+}
+
+blockquote{
+    background:white;
+    padding:30px;
+    border-left:5px solid #51cc86;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+ blockquote p{
+    font-style:italic;
+    margin-bottom:15px;
+}
+
+cite{
+    font-weight:bold;
+    color:#51cc86;
+}
+
+.placements-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    background: #e9ebeb;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.facilities-list{
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+   background: #e9ebeb;
+  padding: 20px;
+}
